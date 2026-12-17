@@ -1,0 +1,12 @@
+# Python 3.12 recommended (Google Colab or local Jupyter).
+# Dependencies used by both ChatGPT and Claude implementations.
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+xgboost
+openpyxl
+scipy
+joblib
+jupyter
